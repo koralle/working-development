@@ -1,0 +1,10 @@
+services:
+  dev: # devcontainer.jsonに指定するサービス名
+    build:
+      context: ./
+      dockerfile: ./Dockerfile
+    volumes:
+      - .:/workspace:cached
+    tty: true
+    container_name: dev
+    restart: unless-stopped

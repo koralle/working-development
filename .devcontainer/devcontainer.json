@@ -1,0 +1,15 @@
+{
+  "name": "Ubuntu",
+
+  "dockerComposeFile": "../compose.yaml",
+  "service": "dev",
+  "workspaceFolder": "/workspace",
+
+  "mounts": [
+    "type=bind,source=.,target=/workspace"
+  ],
+
+  "containerEnv": {
+    "LANG": "ja_JP.UTF-8"
+  }
+}

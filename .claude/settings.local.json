@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(superpowers:brainstorming)",
+      "Bash(gemini:*)",
+      "Skill(superpowers:using-superpowers)",
+      "Skill(dig:dig)"
+    ]
+  }
+}
